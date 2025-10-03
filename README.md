@@ -1,4 +1,4 @@
-# CPP-22-BIG-0-NOTATION# Report on Big-O Notation
+# CPP-22 Big-O Notation
 
 ## Introduction
 
